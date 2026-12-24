@@ -12,6 +12,7 @@ bin/*
 # Test artifacts
 *.test
 *.out
+coverage/
 
 # Go workspace file
 go.work

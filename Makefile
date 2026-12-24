@@ -1,6 +1,19 @@
 GO ?= go
 
-.PHONY: test vet fmt fmt-check check
+.PHONY: coverage coverage-html coverage-func test vet fmt fmt-check check
+
+COVERAGE_DIR := coverage
+COVERAGE_FILE := $(COVERAGE_DIR)/coverage.out
+
+coverage:
+	mkdir -p $(COVERAGE_DIR)
+	$(GO) test -coverprofile=$(COVERAGE_FILE) ./...
+
+coverage-html: coverage
+	$(GO) tool cover -html=$(COVERAGE_FILE)
+
+coverage-func: coverage
+	$(GO) tool cover -func=$(COVERAGE_FILE)
 
 test:
 	$(GO) test ./...
