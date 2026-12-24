@@ -1,0 +1,27 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/*
+
+# Build output
+/dist/
+
+# Test artifacts
+*.test
+*.out
+
+# Go workspace file
+go.work
+
+# Editor and IDE paraphernalia
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
