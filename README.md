@@ -1,6 +1,6 @@
 # Go Common Libraries
 
-A collection of reusable string utilities for Go, complementing the standard library's [`strings`](https://pkg.go.dev/strings) and [`strconv`](https://pkg.go.dev/strconv) packages.
+A collection of reusable Go packages providing common utilities for strings, numeric parsing, and validation.
 
 ## Installation
 
