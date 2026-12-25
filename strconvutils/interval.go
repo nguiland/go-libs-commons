@@ -50,8 +50,8 @@ func parseNumberInInterval[T Number](value string, lower, upper T, kind interval
 
 	value = strings.TrimSpace(value)
 
-	if value == stringutils.Empty {
-		return zero, fmt.Errorf("value cannot be empty")
+	if stringutils.IsEmpty(value) {
+		return zero, fmt.Errorf("value cannot be blank")
 	}
 
 	number, err := ParseNumber[T](value)
