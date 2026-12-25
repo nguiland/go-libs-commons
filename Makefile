@@ -1,6 +1,6 @@
 GO ?= go
 
-.PHONY: coverage coverage-html coverage-func test vet fmt fmt-check check
+.PHONY: coverage coverage-html coverage-func test vet fmt fmt-check check clean
 
 COVERAGE_DIR := coverage
 COVERAGE_FILE := $(COVERAGE_DIR)/coverage.out
@@ -33,3 +33,6 @@ fmt-check:
 	fi
 
 check: fmt-check vet test
+
+clean:
+	rm -rf $(COVERAGE_DIR)
